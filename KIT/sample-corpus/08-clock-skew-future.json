@@ -1,0 +1,83 @@
+{
+  "batch_id": "f9770de7-a2f9-483d-a16a-9fd2708bdb46",
+  "created_at": "2036-01-15T10:00:00Z",
+  "source_module": "hk2026-generator-dev",
+  "public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEa/hdX+hFmLEMphmewJzNfTXc1xlf3R3Hc3oMZwBu8lG5UvJe7B3u0fyhkYOJkEZjV9MUrft+l2C42a/I85qVrQ==",
+  "payload_hash": "db63fac64192c733f85b5db60c331b9f48fe30ec8e15ddcb9497ae89578cd106",
+  "signature": "MEQCIApktpEW3YB3eXSfSmVbSd1e2P3VClQAn6BvI3h58sFpAiAY+pjZTCcAriWL2O/IUx74i+gXIr5mB9aydCX1GKz9sg==",
+  "pow_challenge": "hk2026-dev-600-5-normal",
+  "pow_nonce": 318,
+  "pow_difficulty": 6,
+  "logs": [
+    {
+      "log_id": "1a4f9e26-ee33-4c84-9a69-bc6bf5038f41",
+      "timestamp": "2036-01-15T10:00:00Z",
+      "source_type": "ssh",
+      "source_node": "node-04",
+      "src_ip": "198.51.100.104",
+      "dst_ip": "203.0.113.114",
+      "subject_id": "subject-055",
+      "actor": "user-029",
+      "action": "read_profile",
+      "status": 201,
+      "free_text": "Opération locale terminée",
+      "event_type": "normal"
+    },
+    {
+      "log_id": "c29e929e-af52-4451-82a3-2cb8a8dd1238",
+      "timestamp": "2036-01-15T10:00:00Z",
+      "source_type": "http",
+      "source_node": "node-04",
+      "src_ip": "198.51.100.161",
+      "dst_ip": "203.0.113.96",
+      "subject_id": "subject-044",
+      "actor": "user-005",
+      "action": "list_items",
+      "status": 204,
+      "free_text": "Opération locale terminée",
+      "event_type": "normal"
+    },
+    {
+      "log_id": "0b0c267c-2386-49ea-b88e-b92d297752a5",
+      "timestamp": "2036-01-15T10:00:00Z",
+      "source_type": "http",
+      "source_node": "node-04",
+      "src_ip": "198.51.100.143",
+      "dst_ip": "203.0.113.179",
+      "subject_id": "subject-066",
+      "actor": "user-001",
+      "action": "read_profile",
+      "status": 200,
+      "free_text": "Opération locale terminée",
+      "event_type": "normal"
+    },
+    {
+      "log_id": "8a30d654-6897-4125-b002-0803804be93f",
+      "timestamp": "2036-01-15T10:00:00Z",
+      "source_type": "http",
+      "source_node": "node-06",
+      "src_ip": "198.51.100.73",
+      "dst_ip": "203.0.113.17",
+      "subject_id": "subject-078",
+      "actor": "user-001",
+      "action": "update_record",
+      "status": 201,
+      "free_text": "Opération locale terminée",
+      "event_type": "normal"
+    },
+    {
+      "log_id": "a78c7458-c7ef-454e-a6e6-6ced05f0fef6",
+      "timestamp": "2036-01-15T10:00:01Z",
+      "source_type": "ssh",
+      "source_node": "node-05",
+      "src_ip": "198.51.100.7",
+      "dst_ip": "203.0.113.148",
+      "subject_id": "subject-031",
+      "actor": "user-036",
+      "action": "list_items",
+      "status": 200,
+      "free_text": "Opération locale terminée",
+      "event_type": "normal"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+hk_logs_received_total
+hk_logs_accepted_total
+hk_batches_total
+hk_ingestion_seconds
+hk_pow_validations_total
+hk_pow_difficulty
+hk_replication_lag_seconds
+hk_storage_healthy
+hk_integrity_last_verification_timestamp
+hk_integrity_incidents_total
+hk_restorations_total
+hk_secret_redactions_total
+hk_privacy_erasure_total
+hk_forensic_access_total
+

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hk2026.local/contracts/storage-status.schema.json",
+  "title": "HK 2026 Storage Status",
+  "type": "object",
+  "required": ["timestamp", "nodes"],
+  "properties": {
+    "timestamp": {"type": "string", "format": "date-time"},
+    "nodes": {
+      "type": "object",
+      "required": ["n1", "n2", "n3"],
+      "properties": {
+        "n1": {"$ref": "#/$defs/node"},
+        "n2": {"$ref": "#/$defs/node"},
+        "n3": {"$ref": "#/$defs/node"}
+      }
+    }
+  },
+  "$defs": {
+    "node": {
+      "type": "object",
+      "required": ["healthy", "object_count", "size_bytes", "replication_lag_seconds"],
+      "properties": {
+        "healthy": {"type": "boolean"},
+        "object_count": {"type": "integer", "minimum": 0},
+        "version_count": {"type": "integer", "minimum": 0},
+        "size_bytes": {"type": "integer", "minimum": 0},
+        "replication_lag_seconds": {"type": "number", "minimum": 0},
+        "last_sync_at": {"type": ["string", "null"], "format": "date-time"},
+        "object_lock_mode": {"type": ["string", "null"], "enum": ["COMPLIANCE", null]},
+        "retention_until": {"type": ["string", "null"], "format": "date-time"}
+      }
+    }
+  }
+}
+

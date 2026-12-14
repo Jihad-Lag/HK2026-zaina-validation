@@ -1,0 +1,18 @@
+{
+  "description": "UTF-8, clés triées, aucun espace JSON, accents non échappés",
+  "input": [
+    {
+      "actor": "équipe-A",
+      "count": 2,
+      "ok": true
+    },
+    {
+      "actor": "jury",
+      "count": 1,
+      "ok": false
+    }
+  ],
+  "canonical_utf8": "[{\"actor\":\"équipe-A\",\"count\":2,\"ok\":true},{\"actor\":\"jury\",\"count\":1,\"ok\":false}]",
+  "canonical_hex": "5b7b226163746f72223a22c3a971756970652d41222c22636f756e74223a322c226f6b223a747275657d2c7b226163746f72223a226a757279222c22636f756e74223a312c226f6b223a66616c73657d5d",
+  "payload_hash": "0447e3d2e1cb66079b787fedb8b00b63eef67d5798f3953c89e173b6dbda9176"
+}

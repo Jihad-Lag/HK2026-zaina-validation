@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hk2026.local/contracts/health-response.schema.json",
+  "title": "HK 2026 Health Response",
+  "type": "object",
+  "required": ["status", "timestamp", "dependencies"],
+  "properties": {
+    "status": {"type": "string", "enum": ["healthy", "degraded", "unhealthy"]},
+    "timestamp": {"type": "string", "format": "date-time"},
+    "dependencies": {
+      "type": "object",
+      "required": ["hot", "n1", "n2", "n3"],
+      "properties": {
+        "hot": {"$ref": "#/$defs/dependency"},
+        "n1": {"$ref": "#/$defs/dependency"},
+        "n2": {"$ref": "#/$defs/dependency"},
+        "n3": {"$ref": "#/$defs/dependency"}
+      }
+    }
+  },
+  "$defs": {
+    "dependency": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": {"type": "string", "enum": ["healthy", "degraded", "unhealthy"]},
+        "latency_ms": {"type": "number", "minimum": 0},
+        "detail": {"type": "string", "maxLength": 256}
+      }
+    }
+  }
+}
+

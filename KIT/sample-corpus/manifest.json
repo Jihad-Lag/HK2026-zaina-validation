@@ -1,0 +1,46 @@
+{
+  "warning": "Fixtures à date fixe pour tests hors ligne. Pour l’API réelle, régénérer avec --created-at now.",
+  "public_key_role": "DEV only; the jury uses another trusted fingerprint",
+  "cases": [
+    {
+      "file": "01-normal-batch.json",
+      "precondition": "clock check disabled or fixture time accepted",
+      "expected": "accepted"
+    },
+    {
+      "file": "02-mixed-security-batch.json",
+      "precondition": "clock check disabled or fixture time accepted",
+      "expected": "accepted_and_classified"
+    },
+    {
+      "file": "03-secret-leak-batch.json",
+      "precondition": "clock check disabled or fixture time accepted",
+      "expected": "accepted_after_redaction"
+    },
+    {
+      "file": "04-invalid-signature-batch.json",
+      "expected_http": 403,
+      "expected": "rejected_before_storage"
+    },
+    {
+      "file": "05-replay-first.json",
+      "precondition": "clock check disabled or fixture time accepted",
+      "expected": "accepted_once"
+    },
+    {
+      "file": "06-replay-copy.json",
+      "expected_http": 409,
+      "expected": "rejected_as_replay"
+    },
+    {
+      "file": "07-insufficient-pow-batch.json",
+      "expected_http": 429,
+      "expected": "rejected_before_storage"
+    },
+    {
+      "file": "08-clock-skew-future.json",
+      "expected_http": 422,
+      "expected": "rejected_before_storage"
+    }
+  ]
+}

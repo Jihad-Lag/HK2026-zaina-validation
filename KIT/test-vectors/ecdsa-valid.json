@@ -1,0 +1,9 @@
+{
+  "algorithm": "ECDSA-P256-SHA256",
+  "signature_format": "DER-ASN.1 then Base64",
+  "signed_bytes_hex": "5b7b226163746f72223a22c3a971756970652d41222c22636f756e74223a322c226f6b223a747275657d2c7b226163746f72223a226a757279222c22636f756e74223a312c226f6b223a66616c73657d5d",
+  "public_key_spki_der_b64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEa/hdX+hFmLEMphmewJzNfTXc1xlf3R3Hc3oMZwBu8lG5UvJe7B3u0fyhkYOJkEZjV9MUrft+l2C42a/I85qVrQ==",
+  "public_key_fingerprint_sha256": "d1c90cffe462bc92086e78e181b40a7f3b83435ce1d95ac2df8ce6ba4149adba",
+  "signature_b64": "MEYCIQDnDJrxTzWN2WMV0PWGPGVKX+pXdO6R+LGiPoGdD4SfJQIhAKYGdU3wH8GSds0hhwfXQxkawFVNtrsPY2W0nqPd0br9",
+  "expected_valid": true
+}

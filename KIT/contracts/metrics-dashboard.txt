@@ -1,0 +1,15 @@
+hk_http_requests_total
+hk_http_request_duration_seconds
+hk_build_info
+hk_custody_chain_length
+hk_privacy_subjects
+hk_integrity_incidents_open
+hk_rejections_total
+hk_pow_window_events
+hk_replication_writes_total
+hk_replication_pending_objects
+hk_integrity_objects_verified_total
+hk_integrity_verification_duration_seconds
+hk_chain_valid
+hk_audit_entries_total
+hk_forensic_denials_total

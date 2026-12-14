@@ -1,0 +1,21 @@
+{
+  "formula_utf8": "pow_challenge + ':' + payload_hash + ':' + decimal_nonce_without_padding",
+  "hash": "SHA-256",
+  "difficulty_rule": "nombre de bits de tête à zéro du digest >= pow_difficulty",
+  "challenge": "hk2026-vector-pow",
+  "payload_hash": "0447e3d2e1cb66079b787fedb8b00b63eef67d5798f3953c89e173b6dbda9176",
+  "valid_6_bits": {
+    "nonce": 21,
+    "digest_hex": "03b2cc46251129c4322a25c719ed4f7a229a5a6375b68de68a6af612fd25f9d8",
+    "leading_zero_bits": 6
+  },
+  "valid_8_bits": {
+    "nonce": 370,
+    "digest_hex": "0040a5a78080079c66fdefec7157a95ea315909588fce6535018327890304ab1",
+    "leading_zero_bits": 9
+  },
+  "invalid_6_bits": {
+    "nonce": 0,
+    "digest_hex": "3c3ea6d8a6d08916a12737b7e71a42b9c5ee1355614be557c5a6fa743df8310f"
+  }
+}

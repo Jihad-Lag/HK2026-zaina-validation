@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hk2026.local/contracts/forensic-proof.schema.json",
+  "title": "HK 2026 Forensic Proof",
+  "type": "object",
+  "required": ["query", "log", "merkle_proof", "custody"],
+  "properties": {
+    "query": {"type": "string"},
+    "log": {
+      "type": "object",
+      "required": ["log_id", "content"],
+      "properties": {
+        "log_id": {"type": "string", "format": "uuid"},
+        "content": {"type": "string"}
+      }
+    },
+    "merkle_proof": {
+      "type": "object",
+      "required": ["leaf_hash", "siblings", "root", "valid"],
+      "properties": {
+        "leaf_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "siblings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["position", "hash"],
+            "properties": {
+              "position": {"type": "string", "enum": ["left", "right"]},
+              "hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+            }
+          }
+        },
+        "root": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "valid": {"type": "boolean"}
+      }
+    },
+    "custody": {
+      "type": "object",
+      "required": [
+        "batch_id",
+        "source_module",
+        "received_at",
+        "storage_nodes",
+        "chain_valid",
+        "signature_valid",
+        "integrity_status"
+      ],
+      "properties": {
+        "batch_id": {"type": "string", "format": "uuid"},
+        "source_module": {"type": "string"},
+        "received_at": {"type": "string", "format": "date-time"},
+        "storage_nodes": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {"type": "string", "enum": ["n1", "n2", "n3"]}
+        },
+        "chain_valid": {"type": "boolean"},
+        "signature_valid": {"type": "boolean"},
+        "integrity_status": {
+          "type": "string",
+          "enum": ["pending", "valid", "corrupt", "restored", "failed", "erased"]
+        }
+      }
+    }
+  }
+}
+

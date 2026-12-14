@@ -1,0 +1,104 @@
+{
+  "leaf_formula": "SHA256(canonical_json(event))",
+  "parent_formula": "SHA256(left_raw_32_bytes || right_raw_32_bytes)",
+  "odd_rule": "duplicate_last",
+  "events": [
+    {
+      "log_id": "4ad5cfbc-1d74-4d1c-b08d-b22fd293056a",
+      "timestamp": "2026-01-15T10:00:00Z",
+      "source_type": "ssh",
+      "source_node": "node-04",
+      "src_ip": "198.51.100.244",
+      "dst_ip": "203.0.113.143",
+      "subject_id": "subject-079",
+      "actor": "user-016",
+      "action": "login_failed",
+      "status": 401,
+      "free_text": "Échec d’authentification répété",
+      "event_type": "brute_force"
+    },
+    {
+      "log_id": "d5de6e91-0742-46e2-87aa-2dbad9e2ec8d",
+      "timestamp": "2026-01-15T10:00:00Z",
+      "source_type": "db",
+      "source_node": "node-04",
+      "src_ip": "198.51.100.45",
+      "dst_ip": "203.0.113.203",
+      "subject_id": "subject-025",
+      "actor": "user-033",
+      "action": "read_profile",
+      "status": 204,
+      "free_text": "Opération locale terminée",
+      "event_type": "normal"
+    },
+    {
+      "log_id": "c75a23c4-8d0d-466b-9651-95371e07ea63",
+      "timestamp": "2026-01-15T10:00:00Z",
+      "source_type": "ssh",
+      "source_node": "node-03",
+      "src_ip": "198.51.100.137",
+      "dst_ip": "203.0.113.121",
+      "subject_id": "subject-027",
+      "actor": "user-022",
+      "action": "update_record",
+      "status": 200,
+      "free_text": "Opération locale terminée",
+      "event_type": "normal"
+    },
+    {
+      "log_id": "9866f058-7009-4d3e-a6b1-e07c8f62fcd6",
+      "timestamp": "2026-01-15T10:00:00Z",
+      "source_type": "http",
+      "source_node": "node-06",
+      "src_ip": "198.51.100.138",
+      "dst_ip": "203.0.113.20",
+      "subject_id": "subject-013",
+      "actor": "user-013",
+      "action": "list_items",
+      "status": 200,
+      "free_text": "Opération locale terminée",
+      "event_type": "normal"
+    },
+    {
+      "log_id": "184cf29a-1677-4ffc-9988-d7c654313a3b",
+      "timestamp": "2026-01-15T10:00:01Z",
+      "source_type": "ssh",
+      "source_node": "node-05",
+      "src_ip": "198.51.100.119",
+      "dst_ip": "203.0.113.212",
+      "subject_id": "subject-011",
+      "actor": "user-014",
+      "action": "login_failed",
+      "status": 401,
+      "free_text": "Échec d’authentification répété",
+      "event_type": "brute_force"
+    }
+  ],
+  "leaves_hex": [
+    "d3c9ef207180b500fcd6fb53bd2111cb8257de7357ec757db70b0f315308cf24",
+    "9787b06f93b78e2220d6de59941f63917260cea887123552b902353a69497b41",
+    "8ca6de68a71907b3a3a25b877bf53e147de978d5a7cc94ef47b3cf8ebc03bc7e",
+    "0fa811e8deec745765d0e9ba3fb189a7e3128af220fbebb2b5696eba1d6f846b",
+    "19edf44502f606bd3719f547c430214d7b77ed0d33584e6e943f8416fa1b572d"
+  ],
+  "root_hex": "84bb350593d5cf8f60327812ea504644b7f98e04b4bb6ff8d8f789006a110095",
+  "proof": {
+    "event_index": 4,
+    "leaf_hex": "19edf44502f606bd3719f547c430214d7b77ed0d33584e6e943f8416fa1b572d",
+    "siblings": [
+      {
+        "position": "right",
+        "hash": "19edf44502f606bd3719f547c430214d7b77ed0d33584e6e943f8416fa1b572d"
+      },
+      {
+        "position": "right",
+        "hash": "83387491362c8ef2a016f53c90d48e49541fd46ee4a286f863b770a208595f69"
+      },
+      {
+        "position": "left",
+        "hash": "be2e3ef7314bebf9202d408a753abcb0445a6c37250efff829aa6481b8391982"
+      }
+    ],
+    "expected_valid": true
+  }
+}
